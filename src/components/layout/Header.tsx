@@ -15,7 +15,7 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-ink/90 backdrop-blur-md border-b border-white/5">
+    <header className="fixed inset-x-0 top-0 z-50 bg-orange-600/90 backdrop-blur-md border-b border-white/15">
       <Container className="flex h-20 items-center justify-between">
         
         {/* تعديل منطقة الشعار لتشمل الصورة والنص */}
@@ -43,7 +43,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm uppercase tracking-widest text-white/80 transition-colors hover:text-white"
+              className="text-sm uppercase tracking-widest text-white/90 transition-colors hover:text-white"
             >
               {link.label}
             </Link>
@@ -84,7 +84,7 @@ export function Header() {
       {/* القائمة المنسدلة للشاشات الصغيرة (كما هو) */}
       <nav
         className={cn(
-          "overflow-hidden border-t border-white/10 bg-ink transition-all duration-300 lg:hidden",
+          "overflow-hidden border-t border-white/15 bg-orange-600 transition-all duration-300 lg:hidden",
           isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0",
         )}
       >
@@ -93,7 +93,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm uppercase tracking-widest text-white/80 transition-colors hover:text-white"
+              className="text-sm uppercase tracking-widest text-white/90 transition-colors hover:text-white"
               onClick={() => setIsOpen(false)}
             >
               {link.label}
