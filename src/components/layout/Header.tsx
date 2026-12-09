@@ -15,7 +15,7 @@ export function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-orange-600/90 backdrop-blur-md border-b border-white/15">
+    <header className="fixed inset-x-0 top-0 z-50 bg-blue-600/90 backdrop-blur-md border-b border-white/15">
       <Container className="flex h-20 items-center justify-between">
         
         {/* تعديل منطقة الشعار لتشمل الصورة والنص */}
@@ -84,7 +84,7 @@ export function Header() {
       {/* القائمة المنسدلة للشاشات الصغيرة (كما هو) */}
       <nav
         className={cn(
-          "overflow-hidden border-t border-white/15 bg-orange-600 transition-all duration-300 lg:hidden",
+          "overflow-hidden border-t border-white/15 bg-blue-600 transition-all duration-300 lg:hidden",
           isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0",
         )}
       >
